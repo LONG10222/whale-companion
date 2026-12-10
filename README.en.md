@@ -14,7 +14,7 @@
 
 DeepSeek handles conversation and tool selection. SQLite stores identity-scoped memory and task state. A local application connects a dedicated QQ client and manages stickers, images, speech, public research and optional Codex work.
 
-The repository contains application source, configuration templates and design notes. Accounts, keys, passwords, chats, contact databases, photos, reference recordings, model weights and downloaded sticker packs stay on the operator's computer. It does not train the hosted DeepSeek model.
+The repository contains application source, configuration templates and design notes, not the operator’s credentials, chats, contacts, media, model weights or downloaded sticker packs. These data are stored locally by default; cloud models and tools may receive the text, images or tool results needed for the current operation. **Local storage does not mean offline operation.** See the [privacy guide](PRIVACY.md).
 
 > Downloads, verified scope and known issues are listed in [Releases](https://github.com/LONG10222/whale-companion/releases). The main branch may contain work awaiting release checks.
 
